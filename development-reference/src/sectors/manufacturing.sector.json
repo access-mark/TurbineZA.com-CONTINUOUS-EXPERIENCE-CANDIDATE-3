@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1",
+  "sector_id": "manufacturing",
+  "display_name": "Manufacturing",
+  "brand_owner": "Turbine",
+  "badge_policy": "Turbine only",
+  "experience": {
+    "entry": "sector_reconstitution",
+    "guided_mode": true,
+    "free_exploration": true,
+    "platform_dissolve": true
+  },
+  "ontology": {
+    "primitives": [
+      "plant",
+      "line",
+      "work order",
+      "machine",
+      "batch",
+      "supplier",
+      "proof"
+    ]
+  },
+  "executive_surfaces": [
+    "Plant command",
+    "Throughput",
+    "Quality",
+    "Maintenance",
+    "Supply"
+  ],
+  "priority_risks": [
+    "throughput loss",
+    "quality escape",
+    "downtime",
+    "working capital"
+  ],
+  "visual_tokens": {
+    "mode": "dark institutional",
+    "density": "controlled",
+    "motion": "state-signalling",
+    "accent_policy": "sector-specific without third-party trade dress"
+  },
+  "guided_journey": [
+    "recognise operating reality",
+    "surface executive pressure",
+    "show governed intervention",
+    "reveal proof and audit",
+    "hand control to visitor"
+  ],
+  "synthetic_data_policy": "fictional organisations, people, identifiers and metrics only"
+}

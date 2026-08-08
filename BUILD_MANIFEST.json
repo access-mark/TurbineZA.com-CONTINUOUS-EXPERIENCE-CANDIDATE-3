@@ -1,0 +1,255 @@
+{
+  "release": "Turbine Continuous Experience Candidate 2",
+  "files": [
+    {
+      "path": "00_CONSTITUTION/TURBINE_BIRTH_AUTHORITY_v1.0.md",
+      "sha256": "984de058f2153bbc74621b147398df3b7a6a6c2b1ea929c2d7ffda3333f58915",
+      "bytes": 1015
+    },
+    {
+      "path": "00_CONSTITUTION/TURBINE_BRAND_AUTHORITY_v1.0.md",
+      "sha256": "48febf03c0ff84dcf324d659ad64ba343e77512c6ba6ca65f536a4851204daf0",
+      "bytes": 637
+    },
+    {
+      "path": "00_CONSTITUTION/TURBINE_EXPERIENCE_CONSTITUTION_v0.1.md",
+      "sha256": "239178d9beb3e92d9a930204146511ab1ae428f282f5b11c7ff0eaaa4eb08367",
+      "bytes": 1217
+    },
+    {
+      "path": "01_SECTOR_DNA_BLUEPRINTS/00_Turbine_Sector_DNA_Programme_v0.1.docx",
+      "sha256": "09fccb71b3d6044b327e6603ea113c4a4532ce410983049f0f8b7690147d212e",
+      "bytes": 40183
+    },
+    {
+      "path": "01_SECTOR_DNA_BLUEPRINTS/01_Healthcare_Sector_DNA_Blueprint_v0.1.docx",
+      "sha256": "bd36663d7c7346d7d1671675acd5c5ed03727c74c30bcf317b9f7420879c2866",
+      "bytes": 40402
+    },
+    {
+      "path": "01_SECTOR_DNA_BLUEPRINTS/02_Mining_Sector_DNA_Blueprint_v0.1.docx",
+      "sha256": "0a2f4fc7a466e4d23b70b3266b311f5a5a55c0c528b7d11e5f95a6e1bddd1ea0",
+      "bytes": 40277
+    },
+    {
+      "path": "01_SECTOR_DNA_BLUEPRINTS/03_Manufacturing_Sector_DNA_Blueprint_v0.1.docx",
+      "sha256": "5a19468f769b7eeef2c4c059224515bcec9617dbe1ce6b56b9e8b563a53f34a1",
+      "bytes": 40274
+    },
+    {
+      "path": "01_SECTOR_DNA_BLUEPRINTS/04_Retail_Sector_DNA_Blueprint_v0.1.docx",
+      "sha256": "427b1a3564892c035d633bc22f3bf57d6e2f6b8efd83078470e73b6e66efc11c",
+      "bytes": 40251
+    },
+    {
+      "path": "01_SECTOR_DNA_BLUEPRINTS/05_IT_Distribution_Sector_DNA_Blueprint_v0.1.docx",
+      "sha256": "47a8856b70faa6558587ed92dfcafb358f0f631d98b6c564718d03e80299dd25",
+      "bytes": 40226
+    },
+    {
+      "path": "01_SECTOR_DNA_BLUEPRINTS/06_IT_Reseller_Integrator_Sector_DNA_Blueprint_v0.1.docx",
+      "sha256": "ecd4850e4c8d2fe046f9dc307c1f99cde17fdfe1a50edf2496c1c1eae7089218",
+      "bytes": 40239
+    },
+    {
+      "path": "01_SECTOR_DNA_BLUEPRINTS/07_Financial_Services_Sector_DNA_Blueprint_v0.1.docx",
+      "sha256": "2083a593d851a13a52261b94a312dedcbb5a965714f0fadcfe52f6c6a09707b9",
+      "bytes": 40274
+    },
+    {
+      "path": "01_SECTOR_DNA_BLUEPRINTS/08_Automotive_Mobility_Sector_DNA_Blueprint_v0.1.docx",
+      "sha256": "44e83b652d34056ab6fcbf56a27d3a14f071b77a84db44161fa38751af33ea70",
+      "bytes": 40378
+    },
+    {
+      "path": "02_SECTOR_MANIFESTS/automotive_mobility.sector.json",
+      "sha256": "d9971ba70369696ac344401f340cfa2a128515c40f3af5ffa5b8743553cac4aa",
+      "bytes": 1196
+    },
+    {
+      "path": "02_SECTOR_MANIFESTS/financial_services.sector.json",
+      "sha256": "0c5f9f5a9d15a9c505444cab230b2d078144100c368fe494a5f6d5512a33a317",
+      "bytes": 1191
+    },
+    {
+      "path": "02_SECTOR_MANIFESTS/healthcare.sector.json",
+      "sha256": "2ceb20cf26c43dbf5d95d7a2a7ba166ea0191a396bd25e47ed0d4815667efa5b",
+      "bytes": 1169
+    },
+    {
+      "path": "02_SECTOR_MANIFESTS/it_distribution.sector.json",
+      "sha256": "36215681494ea3f31230dc9d1aca8785616e217edce4196c94d487939e001fc8",
+      "bytes": 1182
+    },
+    {
+      "path": "02_SECTOR_MANIFESTS/it_reseller_integrator.sector.json",
+      "sha256": "37da365cf8678e0800c46d63aca4c817e77de783129f9e969654c5c3a92c27e8",
+      "bytes": 1189
+    },
+    {
+      "path": "02_SECTOR_MANIFESTS/manufacturing.sector.json",
+      "sha256": "8aaed36b29dd72d41b04e303ec78a871baacf1780c43b9f2dd58b08a6501de24",
+      "bytes": 1167
+    },
+    {
+      "path": "02_SECTOR_MANIFESTS/mining.sector.json",
+      "sha256": "a54b48663a5f13fb5316a948d5e7ccbb6fe1a200410f835cd4161b38896374c1",
+      "bytes": 1170
+    },
+    {
+      "path": "02_SECTOR_MANIFESTS/retail.sector.json",
+      "sha256": "ae5fcefeddf13fb82d25ef147b407f3be8792b43f0fc8e75010385656770f63a",
+      "bytes": 1156
+    },
+    {
+      "path": "03_EXPERIENCE_ENGINE/EXPERIENCE_ENGINE_SPEC_v0.1.md",
+      "sha256": "b52d38c61ff4279108f11cc4c91f730a89eed942fab1bac7040ef5bfae3ab6e7",
+      "bytes": 1244
+    },
+    {
+      "path": "04_GUIDED_JOURNEYS/GUIDED_INTELLIGENCE_CONTRACT_v0.1.md",
+      "sha256": "5585f642fa00c1b7e8be684b622461e2838e0b1ac45d1855794b08420e7f807c",
+      "bytes": 634
+    },
+    {
+      "path": "05_SYNTHETIC_REALITIES/SYNTHETIC_DATA_STANDARD_v0.1.md",
+      "sha256": "0368b48f02473849a05692104b93e92167ae9bb0bf4a893c16c8d21408617873",
+      "bytes": 335
+    },
+    {
+      "path": "06_BUILD_SPEC/IMPLEMENTATION_SEQUENCE_v0.1.md",
+      "sha256": "8f0ed6d4febdf6f45e0636eb897b0e74a718ad8da56d725844c98c63bf37c22e",
+      "bytes": 554
+    },
+    {
+      "path": "BUILD_REPORT.md",
+      "sha256": "8284256f05db4422891783d9027caa471d3811bf5d53c20e999ca371c952862d",
+      "bytes": 890
+    },
+    {
+      "path": "README.md",
+      "sha256": "f0c3a461763c1a46978b5a1dce7658d6d387cb5a49202eb6c74b91d8eda4e842",
+      "bytes": 2495
+    },
+    {
+      "path": "assets/app.css",
+      "sha256": "9eae6a81a3b5dda20bd6dbdc899172d87bbbd5a701cffca82fc9f82e2dc985b5",
+      "bytes": 19034
+    },
+    {
+      "path": "assets/app.js",
+      "sha256": "edceb529d79312f659ab423f3d68ab1e63ac3d09f47cd086965fe06308e85dd5",
+      "bytes": 20012
+    },
+    {
+      "path": "assets/turbine-logo-master.png",
+      "sha256": "ce7eb512f53cf1d66f4c74d19b3fcb7e7e667d698e930bee981104858bc10532",
+      "bytes": 2484920
+    },
+    {
+      "path": "assets/turbine-logo-master.sha256.txt",
+      "sha256": "39662788bb4f567940379f949139f809605c22b3a20fb75ab4e35637884067d4",
+      "bytes": 97
+    },
+    {
+      "path": "data/sectors/automotive_mobility.sector.json",
+      "sha256": "d9971ba70369696ac344401f340cfa2a128515c40f3af5ffa5b8743553cac4aa",
+      "bytes": 1196
+    },
+    {
+      "path": "data/sectors/financial_services.sector.json",
+      "sha256": "0c5f9f5a9d15a9c505444cab230b2d078144100c368fe494a5f6d5512a33a317",
+      "bytes": 1191
+    },
+    {
+      "path": "data/sectors/healthcare.sector.json",
+      "sha256": "2ceb20cf26c43dbf5d95d7a2a7ba166ea0191a396bd25e47ed0d4815667efa5b",
+      "bytes": 1169
+    },
+    {
+      "path": "data/sectors/it_distribution.sector.json",
+      "sha256": "36215681494ea3f31230dc9d1aca8785616e217edce4196c94d487939e001fc8",
+      "bytes": 1182
+    },
+    {
+      "path": "data/sectors/it_reseller_integrator.sector.json",
+      "sha256": "37da365cf8678e0800c46d63aca4c817e77de783129f9e969654c5c3a92c27e8",
+      "bytes": 1189
+    },
+    {
+      "path": "data/sectors/manufacturing.sector.json",
+      "sha256": "8aaed36b29dd72d41b04e303ec78a871baacf1780c43b9f2dd58b08a6501de24",
+      "bytes": 1167
+    },
+    {
+      "path": "data/sectors/mining.sector.json",
+      "sha256": "a54b48663a5f13fb5316a948d5e7ccbb6fe1a200410f835cd4161b38896374c1",
+      "bytes": 1170
+    },
+    {
+      "path": "data/sectors/retail.sector.json",
+      "sha256": "ae5fcefeddf13fb82d25ef147b407f3be8792b43f0fc8e75010385656770f63a",
+      "bytes": 1156
+    },
+    {
+      "path": "development-reference/package.json",
+      "sha256": "39072972f90ad7d9bc8eebac5987ca3eee2fe778a8d5af9700b2b29d54fe6754",
+      "bytes": 336
+    },
+    {
+      "path": "development-reference/src/main.tsx",
+      "sha256": "b46502c97b9fdcd70026aecda83ac5be7c20f92cd8adc38a8bbb8819768246bb",
+      "bytes": 4990
+    },
+    {
+      "path": "development-reference/src/sectors/automotive_mobility.sector.json",
+      "sha256": "d9971ba70369696ac344401f340cfa2a128515c40f3af5ffa5b8743553cac4aa",
+      "bytes": 1196
+    },
+    {
+      "path": "development-reference/src/sectors/financial_services.sector.json",
+      "sha256": "0c5f9f5a9d15a9c505444cab230b2d078144100c368fe494a5f6d5512a33a317",
+      "bytes": 1191
+    },
+    {
+      "path": "development-reference/src/sectors/healthcare.sector.json",
+      "sha256": "2ceb20cf26c43dbf5d95d7a2a7ba166ea0191a396bd25e47ed0d4815667efa5b",
+      "bytes": 1169
+    },
+    {
+      "path": "development-reference/src/sectors/it_distribution.sector.json",
+      "sha256": "36215681494ea3f31230dc9d1aca8785616e217edce4196c94d487939e001fc8",
+      "bytes": 1182
+    },
+    {
+      "path": "development-reference/src/sectors/it_reseller_integrator.sector.json",
+      "sha256": "37da365cf8678e0800c46d63aca4c817e77de783129f9e969654c5c3a92c27e8",
+      "bytes": 1189
+    },
+    {
+      "path": "development-reference/src/sectors/manufacturing.sector.json",
+      "sha256": "8aaed36b29dd72d41b04e303ec78a871baacf1780c43b9f2dd58b08a6501de24",
+      "bytes": 1167
+    },
+    {
+      "path": "development-reference/src/sectors/mining.sector.json",
+      "sha256": "a54b48663a5f13fb5316a948d5e7ccbb6fe1a200410f835cd4161b38896374c1",
+      "bytes": 1170
+    },
+    {
+      "path": "development-reference/src/sectors/retail.sector.json",
+      "sha256": "ae5fcefeddf13fb82d25ef147b407f3be8792b43f0fc8e75010385656770f63a",
+      "bytes": 1156
+    },
+    {
+      "path": "development-reference/src/styles/app.css",
+      "sha256": "cb676d1a007a47d846d5d81b1a06df422faf4cafff8ee6e1b2c082125cde3407",
+      "bytes": 5965
+    },
+    {
+      "path": "index.html",
+      "sha256": "e90199a42c4754254231e382a734195531a096a8c7742f32367222f7c62a683e",
+      "bytes": 1749
+    }
+  ]
+}

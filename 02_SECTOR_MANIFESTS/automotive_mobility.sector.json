@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1",
+  "sector_id": "automotive_mobility",
+  "display_name": "Automotive & Mobility",
+  "brand_owner": "Turbine",
+  "badge_policy": "Turbine only",
+  "experience": {
+    "entry": "sector_reconstitution",
+    "guided_mode": true,
+    "free_exploration": true,
+    "platform_dissolve": true
+  },
+  "ontology": {
+    "primitives": [
+      "plant",
+      "vehicle",
+      "component",
+      "supplier",
+      "line",
+      "warranty case",
+      "proof"
+    ]
+  },
+  "executive_surfaces": [
+    "Production command",
+    "Supply",
+    "Quality",
+    "Vehicle flow",
+    "Warranty"
+  ],
+  "priority_risks": [
+    "line stop",
+    "supplier failure",
+    "quality escape",
+    "warranty exposure"
+  ],
+  "visual_tokens": {
+    "mode": "dark institutional",
+    "density": "controlled",
+    "motion": "state-signalling",
+    "accent_policy": "sector-specific without third-party trade dress"
+  },
+  "guided_journey": [
+    "recognise operating reality",
+    "surface executive pressure",
+    "show governed intervention",
+    "reveal proof and audit",
+    "hand control to visitor"
+  ],
+  "synthetic_data_policy": "fictional organisations, people, identifiers and metrics only"
+}

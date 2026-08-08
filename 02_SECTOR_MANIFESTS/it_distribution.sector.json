@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1",
+  "sector_id": "it_distribution",
+  "display_name": "IT Distribution",
+  "brand_owner": "Turbine",
+  "badge_policy": "Turbine only",
+  "experience": {
+    "entry": "sector_reconstitution",
+    "guided_mode": true,
+    "free_exploration": true,
+    "platform_dissolve": true
+  },
+  "ontology": {
+    "primitives": [
+      "vendor",
+      "sku",
+      "warehouse",
+      "reseller",
+      "allocation",
+      "credit line",
+      "proof"
+    ]
+  },
+  "executive_surfaces": [
+    "Channel command",
+    "Stock",
+    "Demand",
+    "Allocation",
+    "Credit"
+  ],
+  "priority_risks": [
+    "stock ageing",
+    "allocation conflict",
+    "credit exposure",
+    "rebate leakage"
+  ],
+  "visual_tokens": {
+    "mode": "dark institutional",
+    "density": "controlled",
+    "motion": "state-signalling",
+    "accent_policy": "sector-specific without third-party trade dress"
+  },
+  "guided_journey": [
+    "recognise operating reality",
+    "surface executive pressure",
+    "show governed intervention",
+    "reveal proof and audit",
+    "hand control to visitor"
+  ],
+  "synthetic_data_policy": "fictional organisations, people, identifiers and metrics only"
+}

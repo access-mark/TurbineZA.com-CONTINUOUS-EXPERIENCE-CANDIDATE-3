@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1",
+  "sector_id": "it_reseller_integrator",
+  "display_name": "IT Reseller / Integrator",
+  "brand_owner": "Turbine",
+  "badge_policy": "Turbine only",
+  "experience": {
+    "entry": "sector_reconstitution",
+    "guided_mode": true,
+    "free_exploration": true,
+    "platform_dissolve": true
+  },
+  "ontology": {
+    "primitives": [
+      "account",
+      "opportunity",
+      "project",
+      "service",
+      "vendor",
+      "renewal",
+      "proof"
+    ]
+  },
+  "executive_surfaces": [
+    "Account command",
+    "Pipeline",
+    "Delivery",
+    "SLA",
+    "Margin"
+  ],
+  "priority_risks": [
+    "forecast risk",
+    "project slippage",
+    "SLA exposure",
+    "margin leakage"
+  ],
+  "visual_tokens": {
+    "mode": "dark institutional",
+    "density": "controlled",
+    "motion": "state-signalling",
+    "accent_policy": "sector-specific without third-party trade dress"
+  },
+  "guided_journey": [
+    "recognise operating reality",
+    "surface executive pressure",
+    "show governed intervention",
+    "reveal proof and audit",
+    "hand control to visitor"
+  ],
+  "synthetic_data_policy": "fictional organisations, people, identifiers and metrics only"
+}

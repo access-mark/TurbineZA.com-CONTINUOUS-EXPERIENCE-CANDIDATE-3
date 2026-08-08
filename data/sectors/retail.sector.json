@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.1",
+  "sector_id": "retail",
+  "display_name": "Retail",
+  "brand_owner": "Turbine",
+  "badge_policy": "Turbine only",
+  "experience": {
+    "entry": "sector_reconstitution",
+    "guided_mode": true,
+    "free_exploration": true,
+    "platform_dissolve": true
+  },
+  "ontology": {
+    "primitives": [
+      "store",
+      "sku",
+      "order",
+      "customer",
+      "distribution node",
+      "promotion",
+      "proof"
+    ]
+  },
+  "executive_surfaces": [
+    "Trading command",
+    "Demand",
+    "Inventory",
+    "Margin",
+    "Fulfilment"
+  ],
+  "priority_risks": [
+    "availability",
+    "margin erosion",
+    "shrinkage",
+    "service level"
+  ],
+  "visual_tokens": {
+    "mode": "dark institutional",
+    "density": "controlled",
+    "motion": "state-signalling",
+    "accent_policy": "sector-specific without third-party trade dress"
+  },
+  "guided_journey": [
+    "recognise operating reality",
+    "surface executive pressure",
+    "show governed intervention",
+    "reveal proof and audit",
+    "hand control to visitor"
+  ],
+  "synthetic_data_policy": "fictional organisations, people, identifiers and metrics only"
+}
